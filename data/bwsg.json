@@ -526,6 +526,30 @@
       "first_seen": "2026-07-31T11:48:04.339412",
       "last_seen": "2026-11-30T23:12:10.708896",
       "last_updated": "2026-11-30T23:12:10.708896",
+      "status": "removed"
+    },
+    "5889-154000040": {
+      "apartment_id": "5889-154000040",
+      "data": {
+        "description": null,
+        "found_at": "2026-11-30T23:36:40.837102",
+        "id": "5889-154000040",
+        "image_url": "https://storage.justimmo.at/thumb/fc8458b2089320edd232a8a587d188cf/fc_h1080_w1920/7hCCDnI61g4h9k2KoylHvP.jpg",
+        "location": "3150 Wilhelmsburg",
+        "markers": [
+          "subsidized",
+          "rental"
+        ],
+        "price": 728.13,
+        "rooms": null,
+        "size": null,
+        "source": "bwsg",
+        "title": "3-Zimmerwohnung – mit Freifläche!",
+        "url": "https://www.bwsg.at/objekt/3-zimmerwohnung-mit-freiflaeche-3/"
+      },
+      "first_seen": "2026-11-30T23:37:45.639251",
+      "last_seen": "2026-11-30T23:37:45.639251",
+      "last_updated": "2026-11-30T23:37:45.639251",
       "status": "active"
     },
     "5889-154000190": {
@@ -550,7 +574,7 @@
       "first_seen": "2026-11-19T11:38:24.035285",
       "last_seen": "2026-11-30T23:12:10.708896",
       "last_updated": "2026-11-30T23:12:10.708896",
-      "status": "active"
+      "status": "removed"
     },
     "5889-154000220": {
       "apartment_id": "5889-154000220",
@@ -862,7 +886,7 @@
       "first_seen": "2026-11-26T11:11:39.374950",
       "last_seen": "2026-11-30T23:12:10.708896",
       "last_updated": "2026-11-30T23:12:10.708896",
-      "status": "active"
+      "status": "removed"
     },
     "5889-160500380": {
       "apartment_id": "5889-160500380",
@@ -910,7 +934,7 @@
       "first_seen": "2026-11-26T09:36:29.845387",
       "last_seen": "2026-11-30T23:12:10.708896",
       "last_updated": "2026-11-30T23:12:10.708896",
-      "status": "active"
+      "status": "removed"
     },
     "5889-160800170": {
       "apartment_id": "5889-160800170",
@@ -934,7 +958,7 @@
       "first_seen": "2026-11-30T23:12:10.708896",
       "last_seen": "2026-11-30T23:12:10.708896",
       "last_updated": "2026-11-30T23:12:10.708896",
-      "status": "active"
+      "status": "removed"
     },
     "5889-160800230": {
       "apartment_id": "5889-160800230",
@@ -958,7 +982,7 @@
       "first_seen": "2026-11-30T23:12:10.708896",
       "last_seen": "2026-11-30T23:12:10.708896",
       "last_updated": "2026-11-30T23:12:10.708896",
-      "status": "active"
+      "status": "removed"
     },
     "5889-160800310": {
       "apartment_id": "5889-160800310",
@@ -1006,7 +1030,7 @@
       "first_seen": "2026-07-31T23:26:10.477096",
       "last_seen": "2026-11-30T23:12:10.708896",
       "last_updated": "2026-11-30T23:12:10.708896",
-      "status": "active"
+      "status": "removed"
     },
     "5889-161000480": {
       "apartment_id": "5889-161000480",
@@ -1126,7 +1150,7 @@
       "first_seen": "2026-07-21T15:15:11.118176",
       "last_seen": "2026-11-30T23:12:10.708896",
       "last_updated": "2026-11-30T23:12:10.708896",
-      "status": "active"
+      "status": "removed"
     },
     "5889-187107": {
       "apartment_id": "5889-187107",
@@ -1414,7 +1438,7 @@
       "first_seen": "2026-04-17T00:56:39.395679",
       "last_seen": "2026-11-30T23:12:10.708896",
       "last_updated": "2026-11-30T23:12:10.708896",
-      "status": "active"
+      "status": "removed"
     },
     "5889-191500071": {
       "apartment_id": "5889-191500071",
@@ -1438,7 +1462,7 @@
       "first_seen": "2026-03-05T00:48:08.845520",
       "last_seen": "2026-11-30T23:12:10.708896",
       "last_updated": "2026-11-30T23:12:10.708896",
-      "status": "active"
+      "status": "removed"
     },
     "5889-238691": {
       "apartment_id": "5889-238691",
@@ -1516,7 +1540,7 @@
       "apartment_id": "5889-464400140",
       "data": {
         "description": null,
-        "found_at": "2026-11-30T23:10:46.942951",
+        "found_at": "2026-11-30T23:36:40.836930",
         "id": "5889-464400140",
         "image_url": "https://storage.justimmo.at/thumb/6b0e32c88717c52565686e7968ddddf4/fc_h1080_w1920/rA9SRoviAGGehado13t8o3.jpg",
         "location": "8301 Hönigtal",
@@ -1532,8 +1556,8 @@
         "url": "https://www.bwsg.at/objekt/8301-kainbach-hoenigtal-schulstrasse-26-28-30-32/"
       },
       "first_seen": "2026-08-10T14:31:19.181508",
-      "last_seen": "2026-11-30T23:12:10.708896",
-      "last_updated": "2026-11-30T23:12:10.708896",
+      "last_seen": "2026-11-30T23:37:45.639251",
+      "last_updated": "2026-11-30T23:37:45.639251",
       "status": "active"
     },
     "5889-468100010": {
@@ -1588,7 +1612,7 @@
       "apartment_id": "5889-468100120",
       "data": {
         "description": null,
-        "found_at": "2026-11-30T23:10:46.943058",
+        "found_at": "2026-11-30T23:36:40.837026",
         "id": "5889-468100120",
         "image_url": "https://storage.justimmo.at/thumb/5d8ddb30f10d5f9ee4762959941ff403/fc_h1080_w1920/1kT9JXBt6mYUwa85nIPC4H.jpg",
         "location": "8720 Knittelfeld",
@@ -1604,8 +1628,8 @@
         "url": "https://www.bwsg.at/objekt/2-zimmer-wohnung-in-knittelfeld/"
       },
       "first_seen": "2026-08-31T23:16:15.431491",
-      "last_seen": "2026-11-30T23:12:10.708896",
-      "last_updated": "2026-11-30T23:12:10.708896",
+      "last_seen": "2026-11-30T23:37:45.639251",
+      "last_updated": "2026-11-30T23:37:45.639251",
       "status": "active"
     },
     "5889-468200010": {
@@ -1726,7 +1750,7 @@
       "first_seen": "2026-07-31T23:26:10.477096",
       "last_seen": "2026-11-30T23:12:10.708896",
       "last_updated": "2026-11-30T23:12:10.708896",
-      "status": "active"
+      "status": "removed"
     },
     "5889-660100100": {
       "apartment_id": "5889-660100100",
@@ -1750,6 +1774,30 @@
       "first_seen": "2026-04-17T00:56:39.395679",
       "last_seen": "2026-11-30T23:12:10.708896",
       "last_updated": "2026-11-30T23:12:10.708896",
+      "status": "removed"
+    },
+    "5889-660100150": {
+      "apartment_id": "5889-660100150",
+      "data": {
+        "description": null,
+        "found_at": "2026-11-30T23:36:40.837175",
+        "id": "5889-660100150",
+        "image_url": "https://storage.justimmo.at/thumb/a8c7ada12dac7dd4148bf2fc3b9101d2/fc_h1080_w1920/4Z5TlxE8RhjlMDiHD8PTNB.jpg",
+        "location": "8600 Bruck an der Mur",
+        "markers": [
+          "subsidized",
+          "rental"
+        ],
+        "price": 491.77,
+        "rooms": null,
+        "size": null,
+        "source": "bwsg",
+        "title": "gemütliche und unbefristete 2-Zimmer-Wohnung – perfekt für Singles oder Paare!",
+        "url": "https://www.bwsg.at/objekt/gemuetliche-und-unbefristete-2-zimmer-wohnung-perfekt-fuer-singles-oder-paare/"
+      },
+      "first_seen": "2026-11-30T23:37:45.639251",
+      "last_seen": "2026-11-30T23:37:45.639251",
+      "last_updated": "2026-11-30T23:37:45.639251",
       "status": "active"
     },
     "5889-660100180": {
@@ -1774,7 +1822,7 @@
       "first_seen": "2026-03-12T23:44:28.191769",
       "last_seen": "2026-11-30T23:12:10.708896",
       "last_updated": "2026-11-30T23:12:10.708896",
-      "status": "active"
+      "status": "removed"
     },
     "5889-660800050": {
       "apartment_id": "5889-660800050",
@@ -1897,6 +1945,6 @@
       "status": "removed"
     }
   },
-  "last_scrape": "2026-11-30T23:12:10.708896",
+  "last_scrape": "2026-11-30T23:37:45.639251",
   "site": "bwsg"
 }
