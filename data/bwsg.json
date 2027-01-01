@@ -120,6 +120,30 @@
       "last_updated": "2026-08-21T09:17:20.304795",
       "status": "removed"
     },
+    "5889-145101100": {
+      "apartment_id": "5889-145101100",
+      "data": {
+        "description": null,
+        "found_at": "2027-01-01T11:35:31.208953",
+        "id": "5889-145101100",
+        "image_url": "https://storage.justimmo.at/thumb/6abfb67750cd9071267d16ebfdb15f29/fc_h1080_w1920/4AzUrW9jja4XLajQKFbTAx.jpg",
+        "location": "3462 Absdorf",
+        "markers": [
+          "subsidized",
+          "rental"
+        ],
+        "price": 597.82,
+        "rooms": null,
+        "size": null,
+        "source": "bwsg",
+        "title": "3-Zimmerwohnung – mit großer Freifläche!",
+        "url": "https://www.bwsg.at/objekt/3-zimmerwohnung-mit-grosser-freiflaeche-2/"
+      },
+      "first_seen": "2027-01-01T11:36:13.914035",
+      "last_seen": "2027-01-01T11:36:13.914035",
+      "last_updated": "2027-01-01T11:36:13.914035",
+      "status": "active"
+    },
     "5889-145102050": {
       "apartment_id": "5889-145102050",
       "data": {
@@ -262,7 +286,7 @@
       "first_seen": "2026-08-15T12:10:41.085167",
       "last_seen": "2027-01-01T11:10:29.391187",
       "last_updated": "2027-01-01T11:10:29.391187",
-      "status": "active"
+      "status": "removed"
     },
     "5889-149000150": {
       "apartment_id": "5889-149000150",
@@ -286,7 +310,7 @@
       "first_seen": "2026-08-31T00:55:49.996680",
       "last_seen": "2027-01-01T11:10:29.391187",
       "last_updated": "2027-01-01T11:10:29.391187",
-      "status": "active"
+      "status": "removed"
     },
     "5889-149000320": {
       "apartment_id": "5889-149000320",
@@ -310,7 +334,7 @@
       "first_seen": "2026-11-24T08:37:06.196068",
       "last_seen": "2027-01-01T11:10:29.391187",
       "last_updated": "2027-01-01T11:10:29.391187",
-      "status": "active"
+      "status": "removed"
     },
     "5889-150200070": {
       "apartment_id": "5889-150200070",
@@ -526,7 +550,7 @@
       "first_seen": "2026-07-31T11:48:04.339412",
       "last_seen": "2027-01-01T11:10:29.391187",
       "last_updated": "2027-01-01T11:10:29.391187",
-      "status": "active"
+      "status": "removed"
     },
     "5889-154000040": {
       "apartment_id": "5889-154000040",
@@ -934,7 +958,7 @@
       "first_seen": "2026-11-26T09:36:29.845387",
       "last_seen": "2027-01-01T11:10:29.391187",
       "last_updated": "2027-01-01T11:10:29.391187",
-      "status": "active"
+      "status": "removed"
     },
     "5889-160800170": {
       "apartment_id": "5889-160800170",
@@ -982,7 +1006,7 @@
       "first_seen": "2026-11-30T23:12:10.708896",
       "last_seen": "2027-01-01T11:10:29.391187",
       "last_updated": "2027-01-01T11:10:29.391187",
-      "status": "active"
+      "status": "removed"
     },
     "5889-160800310": {
       "apartment_id": "5889-160800310",
@@ -1030,7 +1054,7 @@
       "first_seen": "2026-07-31T23:26:10.477096",
       "last_seen": "2027-01-01T11:10:29.391187",
       "last_updated": "2027-01-01T11:10:29.391187",
-      "status": "active"
+      "status": "removed"
     },
     "5889-161000480": {
       "apartment_id": "5889-161000480",
@@ -1150,7 +1174,7 @@
       "first_seen": "2026-07-21T15:15:11.118176",
       "last_seen": "2027-01-01T11:10:29.391187",
       "last_updated": "2027-01-01T11:10:29.391187",
-      "status": "active"
+      "status": "removed"
     },
     "5889-187107": {
       "apartment_id": "5889-187107",
@@ -1438,7 +1462,7 @@
       "first_seen": "2026-04-17T00:56:39.395679",
       "last_seen": "2027-01-01T11:10:29.391187",
       "last_updated": "2027-01-01T11:10:29.391187",
-      "status": "active"
+      "status": "removed"
     },
     "5889-191500071": {
       "apartment_id": "5889-191500071",
@@ -1462,7 +1486,7 @@
       "first_seen": "2026-03-05T00:48:08.845520",
       "last_seen": "2027-01-01T11:10:29.391187",
       "last_updated": "2027-01-01T11:10:29.391187",
-      "status": "active"
+      "status": "removed"
     },
     "5889-238691": {
       "apartment_id": "5889-238691",
@@ -1558,7 +1582,7 @@
       "first_seen": "2026-08-10T14:31:19.181508",
       "last_seen": "2027-01-01T11:10:29.391187",
       "last_updated": "2027-01-01T11:10:29.391187",
-      "status": "active"
+      "status": "removed"
     },
     "5889-468100010": {
       "apartment_id": "5889-468100010",
@@ -1630,7 +1654,7 @@
       "first_seen": "2026-08-31T23:16:15.431491",
       "last_seen": "2027-01-01T11:10:29.391187",
       "last_updated": "2027-01-01T11:10:29.391187",
-      "status": "active"
+      "status": "removed"
     },
     "5889-468200010": {
       "apartment_id": "5889-468200010",
@@ -1732,7 +1756,7 @@
       "apartment_id": "5889-65271002",
       "data": {
         "description": null,
-        "found_at": "2027-01-01T11:09:38.987476",
+        "found_at": "2027-01-01T11:35:31.208089",
         "id": "5889-65271002",
         "image_url": "https://storage.justimmo.at/thumb/538b35f69bc327fa39332080bf19c816/fc_h1080_w1920/2XSICuYGZVXB6mro2Vubie.jpg",
         "location": "3340 Waidhofen an der Ybbs",
@@ -1748,15 +1772,15 @@
         "url": "https://www.bwsg.at/objekt/3-zimmer-wohnung-in-waidhofen-an-der-ybbs/"
       },
       "first_seen": "2026-07-31T23:26:10.477096",
-      "last_seen": "2027-01-01T11:10:29.391187",
-      "last_updated": "2027-01-01T11:10:29.391187",
+      "last_seen": "2027-01-01T11:36:13.914035",
+      "last_updated": "2027-01-01T11:36:13.914035",
       "status": "active"
     },
     "5889-660100100": {
       "apartment_id": "5889-660100100",
       "data": {
         "description": null,
-        "found_at": "2027-01-01T11:09:38.987756",
+        "found_at": "2027-01-01T11:35:31.208399",
         "id": "5889-660100100",
         "image_url": "https://storage.justimmo.at/thumb/400b8ede8da4dfb3356b46397ab2dce0/fc_h1080_w1920/6ni50iXHE8tEineL0NAHc7.jpg",
         "location": "8600 Bruck an der Mur",
@@ -1772,15 +1796,15 @@
         "url": "https://www.bwsg.at/objekt/unbefristet-nette-25-zimmer-wohnung/"
       },
       "first_seen": "2026-04-17T00:56:39.395679",
-      "last_seen": "2027-01-01T11:10:29.391187",
-      "last_updated": "2027-01-01T11:10:29.391187",
+      "last_seen": "2027-01-01T11:36:13.914035",
+      "last_updated": "2027-01-01T11:36:13.914035",
       "status": "active"
     },
     "5889-660100150": {
       "apartment_id": "5889-660100150",
       "data": {
         "description": null,
-        "found_at": "2026-11-30T23:36:40.837175",
+        "found_at": "2027-01-01T11:35:31.208541",
         "id": "5889-660100150",
         "image_url": "https://storage.justimmo.at/thumb/a8c7ada12dac7dd4148bf2fc3b9101d2/fc_h1080_w1920/4Z5TlxE8RhjlMDiHD8PTNB.jpg",
         "location": "8600 Bruck an der Mur",
@@ -1796,15 +1820,15 @@
         "url": "https://www.bwsg.at/objekt/gemuetliche-und-unbefristete-2-zimmer-wohnung-perfekt-fuer-singles-oder-paare/"
       },
       "first_seen": "2026-11-30T23:37:45.639251",
-      "last_seen": "2026-11-30T23:37:45.639251",
-      "last_updated": "2026-11-30T23:37:45.639251",
-      "status": "removed"
+      "last_seen": "2027-01-01T11:36:13.914035",
+      "last_updated": "2027-01-01T11:36:13.914035",
+      "status": "active"
     },
     "5889-660100180": {
       "apartment_id": "5889-660100180",
       "data": {
         "description": null,
-        "found_at": "2027-01-01T11:09:38.987616",
+        "found_at": "2027-01-01T11:35:31.208254",
         "id": "5889-660100180",
         "image_url": "https://storage.justimmo.at/thumb/b17823d0583218a40056ade1c07a5df0/fc_h1080_w1920/2AMPKG4KFZyJtRb53jL3Km.jpg",
         "location": "8600 Bruck an der Mur",
@@ -1820,8 +1844,80 @@
         "url": "https://www.bwsg.at/objekt/2-zimmer-wohnung-in-bruck-an-der-mur-40-m%c2%b2/"
       },
       "first_seen": "2026-03-12T23:44:28.191769",
-      "last_seen": "2027-01-01T11:10:29.391187",
-      "last_updated": "2027-01-01T11:10:29.391187",
+      "last_seen": "2027-01-01T11:36:13.914035",
+      "last_updated": "2027-01-01T11:36:13.914035",
+      "status": "active"
+    },
+    "5889-660100190": {
+      "apartment_id": "5889-660100190",
+      "data": {
+        "description": null,
+        "found_at": "2027-01-01T11:35:31.208683",
+        "id": "5889-660100190",
+        "image_url": "https://storage.justimmo.at/thumb/ff6973aac6d15e63414cf1edab3e6dea/fc_h1080_w1920/5wpqraYZkMK18ud9V2LoPN.jpg",
+        "location": "8600 Bruck an der Mur",
+        "markers": [
+          "subsidized",
+          "rental"
+        ],
+        "price": 495.11,
+        "rooms": null,
+        "size": null,
+        "source": "bwsg",
+        "title": "unbefristete 2-Zimmerwohnung!",
+        "url": "https://www.bwsg.at/objekt/unbefristete-2-zimmerwohnung/"
+      },
+      "first_seen": "2027-01-01T11:36:13.914035",
+      "last_seen": "2027-01-01T11:36:13.914035",
+      "last_updated": "2027-01-01T11:36:13.914035",
+      "status": "active"
+    },
+    "5889-660200020": {
+      "apartment_id": "5889-660200020",
+      "data": {
+        "description": null,
+        "found_at": "2027-01-01T11:35:31.209117",
+        "id": "5889-660200020",
+        "image_url": "https://storage.justimmo.at/thumb/dc5bce496603c25c452efe2e3a1b32d2/fc_h1080_w1920/9rNvAgyUNRMAaBnMYXWYO.jpg",
+        "location": "8240 Friedberg",
+        "markers": [
+          "subsidized",
+          "rental"
+        ],
+        "price": 439.48,
+        "rooms": null,
+        "size": null,
+        "source": "bwsg",
+        "title": "2-Zimmer-Wohnung mit Balkon in Friedberg",
+        "url": "https://www.bwsg.at/objekt/bahnhofstrasse-10-02-bastlerhit-1-monat-mietfrei/"
+      },
+      "first_seen": "2027-01-01T11:36:13.914035",
+      "last_seen": "2027-01-01T11:36:13.914035",
+      "last_updated": "2027-01-01T11:36:13.914035",
+      "status": "active"
+    },
+    "5889-660200150": {
+      "apartment_id": "5889-660200150",
+      "data": {
+        "description": null,
+        "found_at": "2027-01-01T11:35:31.208818",
+        "id": "5889-660200150",
+        "image_url": "https://storage.justimmo.at/thumb/bf06ed7b7212674207f2ef13520767ad/fc_h1080_w1920/3azTCfRLlDl3weVTlMmsDS.jpg",
+        "location": "8240 Friedberg",
+        "markers": [
+          "subsidized",
+          "rental"
+        ],
+        "price": 450.64,
+        "rooms": null,
+        "size": null,
+        "source": "bwsg",
+        "title": "Unbefristete 2-Zimmer-Wohnung mit Balkon!",
+        "url": "https://www.bwsg.at/objekt/unbefristete-2-zimmer-wohnung-mit-balkon/"
+      },
+      "first_seen": "2027-01-01T11:36:13.914035",
+      "last_seen": "2027-01-01T11:36:13.914035",
+      "last_updated": "2027-01-01T11:36:13.914035",
       "status": "active"
     },
     "5889-660800050": {
@@ -1945,6 +2041,6 @@
       "status": "removed"
     }
   },
-  "last_scrape": "2027-01-01T11:10:29.391187",
+  "last_scrape": "2027-01-01T11:36:13.914035",
   "site": "bwsg"
 }
