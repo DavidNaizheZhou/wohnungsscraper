@@ -124,7 +124,7 @@
       "apartment_id": "5889-145101100",
       "data": {
         "description": null,
-        "found_at": "2027-01-01T11:35:31.208953",
+        "found_at": "2027-01-01T12:15:12.630055",
         "id": "5889-145101100",
         "image_url": "https://storage.justimmo.at/thumb/6abfb67750cd9071267d16ebfdb15f29/fc_h1080_w1920/4AzUrW9jja4XLajQKFbTAx.jpg",
         "location": "3462 Absdorf",
@@ -140,8 +140,8 @@
         "url": "https://www.bwsg.at/objekt/3-zimmerwohnung-mit-grosser-freiflaeche-2/"
       },
       "first_seen": "2027-01-01T11:36:13.914035",
-      "last_seen": "2027-01-01T11:36:13.914035",
-      "last_updated": "2027-01-01T11:36:13.914035",
+      "last_seen": "2027-01-01T12:15:54.427939",
+      "last_updated": "2027-01-01T12:15:54.427939",
       "status": "active"
     },
     "5889-145102050": {
@@ -1774,7 +1774,7 @@
       "first_seen": "2026-07-31T23:26:10.477096",
       "last_seen": "2027-01-01T11:36:13.914035",
       "last_updated": "2027-01-01T11:36:13.914035",
-      "status": "active"
+      "status": "removed"
     },
     "5889-660100100": {
       "apartment_id": "5889-660100100",
@@ -1798,13 +1798,13 @@
       "first_seen": "2026-04-17T00:56:39.395679",
       "last_seen": "2027-01-01T11:36:13.914035",
       "last_updated": "2027-01-01T11:36:13.914035",
-      "status": "active"
+      "status": "removed"
     },
     "5889-660100150": {
       "apartment_id": "5889-660100150",
       "data": {
         "description": null,
-        "found_at": "2027-01-01T11:35:31.208541",
+        "found_at": "2027-01-01T12:15:12.629960",
         "id": "5889-660100150",
         "image_url": "https://storage.justimmo.at/thumb/a8c7ada12dac7dd4148bf2fc3b9101d2/fc_h1080_w1920/4Z5TlxE8RhjlMDiHD8PTNB.jpg",
         "location": "8600 Bruck an der Mur",
@@ -1820,8 +1820,8 @@
         "url": "https://www.bwsg.at/objekt/gemuetliche-und-unbefristete-2-zimmer-wohnung-perfekt-fuer-singles-oder-paare/"
       },
       "first_seen": "2026-11-30T23:37:45.639251",
-      "last_seen": "2027-01-01T11:36:13.914035",
-      "last_updated": "2027-01-01T11:36:13.914035",
+      "last_seen": "2027-01-01T12:15:54.427939",
+      "last_updated": "2027-01-01T12:15:54.427939",
       "status": "active"
     },
     "5889-660100180": {
@@ -1846,7 +1846,7 @@
       "first_seen": "2026-03-12T23:44:28.191769",
       "last_seen": "2027-01-01T11:36:13.914035",
       "last_updated": "2027-01-01T11:36:13.914035",
-      "status": "active"
+      "status": "removed"
     },
     "5889-660100190": {
       "apartment_id": "5889-660100190",
@@ -1870,13 +1870,13 @@
       "first_seen": "2027-01-01T11:36:13.914035",
       "last_seen": "2027-01-01T11:36:13.914035",
       "last_updated": "2027-01-01T11:36:13.914035",
-      "status": "active"
+      "status": "removed"
     },
     "5889-660200020": {
       "apartment_id": "5889-660200020",
       "data": {
         "description": null,
-        "found_at": "2027-01-01T11:35:31.209117",
+        "found_at": "2027-01-01T12:15:12.630177",
         "id": "5889-660200020",
         "image_url": "https://storage.justimmo.at/thumb/dc5bce496603c25c452efe2e3a1b32d2/fc_h1080_w1920/9rNvAgyUNRMAaBnMYXWYO.jpg",
         "location": "8240 Friedberg",
@@ -1892,8 +1892,8 @@
         "url": "https://www.bwsg.at/objekt/bahnhofstrasse-10-02-bastlerhit-1-monat-mietfrei/"
       },
       "first_seen": "2027-01-01T11:36:13.914035",
-      "last_seen": "2027-01-01T11:36:13.914035",
-      "last_updated": "2027-01-01T11:36:13.914035",
+      "last_seen": "2027-01-01T12:15:54.427939",
+      "last_updated": "2027-01-01T12:15:54.427939",
       "status": "active"
     },
     "5889-660200150": {
@@ -1918,7 +1918,7 @@
       "first_seen": "2027-01-01T11:36:13.914035",
       "last_seen": "2027-01-01T11:36:13.914035",
       "last_updated": "2027-01-01T11:36:13.914035",
-      "status": "active"
+      "status": "removed"
     },
     "5889-660800050": {
       "apartment_id": "5889-660800050",
@@ -2041,6 +2041,6 @@
       "status": "removed"
     }
   },
-  "last_scrape": "2027-01-01T11:36:13.914035",
+  "last_scrape": "2027-01-01T12:15:54.427939",
   "site": "bwsg"
 }
